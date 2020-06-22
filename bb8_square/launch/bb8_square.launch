@@ -1,0 +1,5 @@
+<launch>
+    <!-- My Package launch file -->
+    <node pkg="bb8_square" type="bb8_square" name="MoveBB8Server" output="screen">
+    </node>
+</launch>

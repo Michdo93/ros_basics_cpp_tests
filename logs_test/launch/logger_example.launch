@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <!-- My Package launch file -->
+    <node   pkg="logs_test"
+            type="logs_test"
+            name="log_demo"
+            output="screen"/>
+    
+</launch>

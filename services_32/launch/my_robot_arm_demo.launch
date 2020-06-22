@@ -1,0 +1,8 @@
+<launch>
+
+  <include file="$(find iri_wam_reproduce_trajectory)/launch/start_service.launch"/>
+
+  <!-- Here will go our python script that calls the execute_trajectory service -->
+  <node pkg="services_32" type="execute_trajectory" name="execute_trajectory_node" output="screen" />
+
+</launch>

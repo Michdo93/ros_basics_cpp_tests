@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="services_31" type="delete_bowl" name="delete_bowl_node" output="screen" />
+</launch>

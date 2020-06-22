@@ -1,0 +1,5 @@
+<launch>
+    <!-- My Package launch file -->
+    <node pkg="action_client_pkg" type="wait" name="wait_for_result" output="screen">
+    </node>
+</launch>

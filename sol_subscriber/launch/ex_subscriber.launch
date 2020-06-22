@@ -1,0 +1,5 @@
+<launch>
+    <!-- My Package launch file -->
+    <node pkg="sol_subscriber" type="ex_subscriber" name="ex_subscriber" output="screen">
+    </node>
+</launch>
